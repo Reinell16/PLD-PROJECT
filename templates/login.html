@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - COMKITE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: #0a0a0a;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+        }
+        .auth-container {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .auth-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px;
+            width: 100%;
+            max-width: 400px;
+        }
+        .auth-input {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.08);
+            color: white;
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+        .auth-input:focus {
+            outline: none;
+            border-color: #8B0000;
+            box-shadow: 0 0 20px rgba(139, 0, 0, 0.4);
+        }
+        .auth-btn {
+            background: linear-gradient(45deg, #8B0000, #ff3333);
+            color: white;
+            border: none;
+            padding: 16px;
+            border-radius: 12px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+        .auth-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(139, 0, 0, 0.5);
+        }
+        .error-message {
+            background: rgba(239, 68, 68, 0.1);
+            border: 1px solid rgba(239, 68, 68, 0.3);
+            color: #ef4444;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <h2 class="text-3xl font-bold text-center mb-8" style="font-family: 'Montserrat', sans-serif;">Login to COMKITE</h2>
+            
+            {% if error %}
+            <div class="error-message">
+                {{ error }}
+            </div>
+            {% endif %}
+
+            {% if success %}
+            <div class="success-message" style="background: rgba(34, 197, 94, 0.1); border: 1px solid rgba(34, 197, 94, 0.3); color: #22c55e; padding: 12px; border-radius: 8px; margin-bottom: 20px; text-align: center;">
+                {{ success }}
+            </div>
+            {% endif %}
+
+            <form method="POST" action="/login">
+                <input type="text" name="username" placeholder="Username" class="auth-input" required>
+                <input type="password" name="password" placeholder="Password" class="auth-input" required>
+                <button type="submit" class="auth-btn">Login</button>
+            </form>
+            
+            <div class="text-center mt-4">
+                <p class="text-slate-400">Don't have an account? 
+                    <a href="/signup" class="text-red-400 hover:text-red-300">Sign up</a>
+                </p>
+            </div>
+            
+            <div class="text-center mt-8">
+                <a href="/" class="text-slate-400 hover:text-white">← Back to Home</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

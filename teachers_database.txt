@@ -1,0 +1,15 @@
+prof jennifer l. marasigan|Prof. Jennifer L. Marasigan|CpE 403 - Computer Engineering as a Discipline|CICS 2nd Flr
+prof christia a. manalo|Prof. Christia A. Manalo|ENGG 403 - Computer-Aided Design|AEB 4th Flr
+prof maria carmela m. carandang|Prof. Maria Carmela M. Carandang|PATHFit 3 - Traditional and Recreational Games|FDC 103
+prof giovanni c. sarcilla|Prof. Giovanni C. Sarcilla|ENGG 404 - Engineering Economics|AEB 2nd Flr
+prof monique a. coliat|Prof. Monique A. Coliat|EE 423 - Fundamentals of Electrical Engineering|AEB 4th Flr
+prof joyce ann g. acob|Prof. Joyce Ann G. Acob|CpE 404 - Programming Logic and Design|CICS 2nd Flr
+prof mercedita d. ocampo|Prof. Mercedita D. Ocampo|CpE 405 - Discrete Mathematics|CICS 2nd Flr
+prof jhon kenneth a. de los reyes|Prof. Jhon Kenneth A. De Los Reyes|MATH 403 - Engineering Data Analysis|AEB 4th Flr
+prof charley b. leuterio|Prof. Charley B. Leuterio|MATH 404 - Differential Equations|AEB 4th Flr
+prof malvin roix orense|Prof. Malvin Roix Orense|ENGG 404 - Engineering Economics|TBA
+prof anthony hernandez|Prof. Anthony Hernandez|CpE 404 - Programming Logic and Design|TBA
+prof kristine bejasa|Prof. Kristine Bejasa|EE 423 - Fundamentals of Electrical Engineering|TBA
+prof laila hernandez|Prof. Laila Hernandez|CpE 403 - Computer Engineering as a Discipline|TBA
+prof ericka vabes ruolda|Prof. Ericka Vabes Ruolda|ENGG 403 - Computer-Aided Design|TBA
+prof ryan banua|Prof. Ryan Banua|MATH 403 - Engineering Data Analysis|TBA
